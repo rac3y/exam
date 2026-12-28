@@ -36,3 +36,5 @@ docker run --rm -p 3000:3000 --env-file .env exam-library
 
 ## Автор
 Девяткин Никита Максимович, группа ПР25.106
+
+Проект: приложение «Библиотека» (Express, Tailwind CSS, Firebase, Docker).
